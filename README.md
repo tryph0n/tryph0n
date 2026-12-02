@@ -6,29 +6,38 @@
 
 For 5 years at Emencia (09/2020 – 06/2025), I designed web applications for research and R&D teams (Constellium, Iconeus, Institut Pasteur, CNRS), from data all the way to HPC cluster computing, and took them to production.
 
+Today I build open-source projects on two subjects: the control of what AI agents do, and reproducible open-data pipelines.
+
+## Current projects
+
+| Project | What it is | Where to look first |
+|---|---|---|
+| [django-reststroke](https://github.com/tryph0n/django-reststroke) | Human-in-the-loop approval for the tool calls of AI agents, in Django: an MCP gateway holds the tool keys, a rule or a person accepts or refuses each call, an append-only audit log keeps every decision. Alpha, on [PyPI](https://pypi.org/project/django-reststroke/). | [Docs](https://django-reststroke.readthedocs.io/), [ADR-004](https://github.com/tryph0n/django-reststroke/blob/main/doc/adr/004-gate-interface.md) (the interface of the gateway and the options left out) |
+| [hybrid-tracker](https://github.com/tryph0n/hybrid-tracker) | Daily data pipeline, two versioned public datasets and a dashboard on drone incidents, sabotage and other hybrid operations in Europe since 2022, as open sources record them. Python, DuckDB, Streamlit, GitHub Actions. | [Dashboard](https://hybrid-tracker.onrender.com), [high-level design](https://hybrid-tracker.readthedocs.io/en/latest/high-level-design.html), [decision records](https://github.com/tryph0n/hybrid-tracker/tree/main/docs/decisions) |
+| [public-money-fr](https://github.com/tryph0n/public-money-fr) | Reproducible pipeline for open data on the French State budget: sources declared in YAML, files pinned by SHA-256, Parquet tables checked with pandera, datasets published to Hugging Face. In progress: one table built today. | [Docs](https://public-money-fr.readthedocs.io/en/latest/), [methods](https://public-money-fr.readthedocs.io/en/latest/methods.html) |
+
+<!-- [AUTHOR TO CONFIRM] Uncomment this section only if it is true, and correct it first.
+A reviewer will ask the question: the three repositories are a few weeks old and their history is dense.
+
+## How I work on these projects
+
+Since 2025 I design and refine an agent workflow: an orchestrator (Claude Opus) calls builder, verifier and corrector agents, and scripts run part of the checks. This workflow wrote the code, the tests and the documents of the three projects above. I set the goal and the requirements of each project, and the required checks of each repository (lint, strict typing, tests, docs build) gate every change.
+-->
+
 ## What I do
 
-- **Back-end**: Python, Django, Django REST Framework, FastAPI, Flask, GraphQL, Wagtail; data modeling, REST APIs, role-based access control, async tasks, PDF and Excel exports
-- **Scientific applications**: modular Django platforms for R&D teams, job configurations for an HPC cluster, processing of computation results, interactive charts with Plotly.js, HTMX and Alpine.js
-- **Data**: ETL/ELT pipelines with Pandas and NumPy, SQL and the Django ORM, data migrations between platforms; dbt, dlt and DuckDB in personal projects
-- **DevOps**: Docker and GitLab CI/CD on every project, Kubernetes (kubectl, kubie, k9s), Helm, Rancher, migration of legacy Django projects from Ansible-managed servers to Kubernetes, GCP (GKE, App Engine, Cloud Run), GitHub Actions, K3s
-- **Legacy code**: Python 2 to 3 and Django 1.8 to 3.2 upgrades, refactoring, repair of Django migrations, non-regression tests
-- **Quality**: pytest, Factory Boy, Flake8, Black, isort, Pyright, Pydantic, Poetry, code review, pair programming, technical documentation
-- **Data science and MLOps**: scikit-learn, PyTorch, MLflow, Streamlit, model serving with FastAPI
-- **Databases**: PostgreSQL, Redis, MySQL, ClickHouse
+- **Back-end**: Python, Django, Django REST Framework, FastAPI; data modeling, REST APIs, role-based access control, async tasks; PostgreSQL
+- **Data**: ETL/ELT pipelines with Pandas, DuckDB and SQL, schema validation, data migrations between platforms
+- **DevOps**: Docker, GitHub Actions and GitLab CI/CD, Kubernetes, Helm, migration of legacy Django projects from Ansible-managed servers to Kubernetes
+- **Quality**: pytest, strict typing, code review, decision records, technical documentation
 - **Team**: code audits, mentoring a client's lead developer, training teams on Kubernetes
 
-## Projects to see first
+## Earlier projects
 
 | Project | What it shows |
 |---|---|
 | [mldrone](https://github.com/tryph0n/mldrone) | Drone classification from radio signals (PyTorch). Evaluation with a file-level split, to avoid any data leakage between segments. |
-| [getarround](https://github.com/tryph0n/getarround) | Delay-analysis dashboard and price-prediction API (FastAPI), with MLflow, Docker, tests and CI. |
-| [learn_helm](https://github.com/tryph0n/learn_helm) | MLflow on Kubernetes (k3s or Scaleway): manifests for MLflow, existing Helm chart for PostgreSQL, artifacts on S3. |
-| [learn_ga_to_psql](https://github.com/tryph0n/learn_ga_to_psql) | PostgreSQL to ClickHouse pipeline with dlt, using full reloads, deployed on K3s with Kubernetes manifests. |
-| [mltrack](https://github.com/tryph0n/mltrack) | Local MLOps stack to compare models: MLflow, PostgreSQL, S3, dashboard. |
-
-More data projects (NLP, clustering, PySpark, scraping and pipelines) are in my repositories.
+| [fitconnect-oltp-olap-k8s](https://github.com/tryph0n/fitconnect-oltp-olap-k8s) | PostgreSQL to ClickHouse pipeline on Kubernetes: a first snapshot with dlt, then change data capture from the replication slot. Learning project from a training course. |
 
 ## Contact
 
