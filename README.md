@@ -1,44 +1,20 @@
-# Samy Saad
+I'm a back-end developer near Paris. I work mostly in Python and Django.
 
-**Back-end Python/Django and DevOps developer**
+I spent nearly five years at Emencia, a web agency. I worked on a platform where materials scientists run their calculations on a computing cluster, rebuilt the licence manager of a neurotech company, and moved more than 50 Django projects to Kubernetes with our sysadmin.
 
-## In short
+These days I build my own projects. You can look at each of them in the browser:
 
-For 5 years at Emencia (09/2020 – 06/2025), I designed web applications for research and R&D teams (Constellium, Iconeus, Institut Pasteur, CNRS), from data all the way to HPC cluster computing, and took them to production.
+| [![django-reststroke](https://django-reststroke.readthedocs.io/en/latest/_static/preview.png)](https://django-reststroke.readthedocs.io/en/latest/#clip) | [![saysold](https://tryph0n.github.io/saysold/preview.png)](https://tryph0n.github.io/saysold/) |
+| --- | --- |
+| [![priceblind](https://tryph0n.github.io/priceblind/img/partage.png)](https://tryph0n.github.io/priceblind/) | [![hybrid-tracker](https://tryph0n.github.io/hybrid-tracker/preview.png)](https://tryph0n.github.io/hybrid-tracker/en/) |
+| [![public-money-fr](https://tryph0n.github.io/public-money-fr/preview.png)](https://tryph0n.github.io/public-money-fr/depenses.html) | |
 
-Today I build open-source projects on two subjects: the control of what AI agents do, and reproducible open-data pipelines.
+- [django-reststroke](https://django-reststroke.readthedocs.io/en/latest/#clip) ([code](https://github.com/tryph0n/django-reststroke)): an AI agent asks before it acts, and a rule or a person says yes or no. An approved call is checked again under a database lock and never sent twice, even after a crash. Alpha.
+- [saysold](https://tryph0n.github.io/saysold/) ([code](https://github.com/tryph0n/saysold)): tells a clothing wholesaler which customers owe him money, and since when. A sale typed without network is sent later and counts once. First version, no real business uses it yet.
+- [priceblind](https://tryph0n.github.io/priceblind/) ([code](https://github.com/tryph0n/priceblind)): advises the customers of an online shop, with prices that come from the catalogue. Plain code reads each sentence of the AI and removes the prices and promises it recognises. Not open to real customers yet. Page in French.
+- [hybrid-tracker](https://tryph0n.github.io/hybrid-tracker/en/) ([code](https://github.com/tryph0n/hybrid-tracker)): drone, sabotage and cyber incidents recorded in Europe, in one table that anyone can filter or download. Reported, confirmed and attributed are separate fields. The pipeline runs every day.
+- [public-money-fr](https://tryph0n.github.io/public-money-fr/depenses.html) ([code](https://github.com/tryph0n/public-money-fr)): what the French Parliament voted and what the State spent, programme by programme. If a source file changes, the data built from it waits until a person has checked the file. Pre-release, site in French.
 
-## Current projects
-
-| Project | What it is | Where to look first |
-|---|---|---|
-| [django-reststroke](https://github.com/tryph0n/django-reststroke) | Human-in-the-loop approval for the tool calls of AI agents, in Django: an MCP gateway holds the tool keys, a rule or a person accepts or refuses each call, an append-only audit log keeps every decision. Alpha, on [PyPI](https://pypi.org/project/django-reststroke/). | [Docs](https://django-reststroke.readthedocs.io/), [ADR-004](https://github.com/tryph0n/django-reststroke/blob/main/doc/adr/004-gate-interface.md) (the interface of the gateway and the options left out) |
-| [hybrid-tracker](https://github.com/tryph0n/hybrid-tracker) | Daily data pipeline, two versioned public datasets and a dashboard on drone incidents, sabotage and other hybrid operations in Europe since 2022, as open sources record them. Python, DuckDB, Streamlit, GitHub Actions. | [Dashboard](https://hybrid-tracker.onrender.com), [high-level design](https://hybrid-tracker.readthedocs.io/en/latest/high-level-design.html), [decision records](https://github.com/tryph0n/hybrid-tracker/tree/main/docs/decisions) |
-| [public-money-fr](https://github.com/tryph0n/public-money-fr) | Reproducible pipeline for open data on the French State budget: sources declared in YAML, files pinned by SHA-256, Parquet tables checked with pandera, datasets published to Hugging Face. In progress: one table built today. | [Docs](https://public-money-fr.readthedocs.io/en/latest/), [methods](https://public-money-fr.readthedocs.io/en/latest/methods.html) |
-
-<!-- [AUTHOR TO CONFIRM] Uncomment this section only if it is true, and correct it first.
-A reviewer will ask the question: the three repositories are a few weeks old and their history is dense.
-
-## How I work on these projects
-
-Since 2025 I design and refine an agent workflow: an orchestrator (Claude Opus) calls builder, verifier and corrector agents, and scripts run part of the checks. This workflow wrote the code, the tests and the documents of the three projects above. I set the goal and the requirements of each project, and the required checks of each repository (lint, strict typing, tests, docs build) gate every change.
--->
-
-## What I do
-
-- **Back-end**: Python, Django, Django REST Framework, FastAPI; data modeling, REST APIs, role-based access control, async tasks; PostgreSQL
-- **Data**: ETL/ELT pipelines with Pandas, DuckDB and SQL, schema validation, data migrations between platforms
-- **DevOps**: Docker, GitHub Actions and GitLab CI/CD, Kubernetes, Helm, migration of legacy Django projects from Ansible-managed servers to Kubernetes
-- **Quality**: pytest, strict typing, code review, decision records, technical documentation
-- **Team**: code audits, mentoring a client's lead developer, training teams on Kubernetes
-
-## Earlier projects
-
-| Project | What it shows |
-|---|---|
-| [mldrone](https://github.com/tryph0n/mldrone) | Drone classification from radio signals (PyTorch). Evaluation with a file-level split, to avoid any data leakage between segments. |
-| [fitconnect-oltp-olap-k8s](https://github.com/tryph0n/fitconnect-oltp-olap-k8s) | PostgreSQL to ClickHouse pipeline on Kubernetes: a first snapshot with dlt, then change data capture from the replication slot. Learning project from a training course. |
-
-## Contact
+AI agents write the code, in a [workflow I designed](https://github.com/tryph0n/hybrid-tracker#how-it-is-built). The design decisions are mine.
 
 [LinkedIn](https://www.linkedin.com/in/samysaad)
