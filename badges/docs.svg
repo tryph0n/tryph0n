@@ -1,0 +1,20 @@
+<svg width="57.8" height="20" viewBox="0 0 578 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Docs">
+  <title>Docs</title>
+  <linearGradient id="lVZoK" x2="0" y2="100%">
+    <stop offset="0" stop-opacity=".1" stop-color="#EEE"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <mask id="AfcSV"><rect width="578" height="200" rx="30" fill="#FFF"/></mask>
+  <g mask="url(#AfcSV)">
+    <rect width="212" height="200" fill="#1a7f37"/>
+    <rect width="366" height="200" fill="#1a7f37" x="212"/>
+    <rect width="578" height="200" fill="url(#lVZoK)"/>
+  </g>
+  <g aria-hidden="true" text-anchor="start" font-family="Verdana,DejaVu Sans,sans-serif" font-size="110">
+    <text x="172" y="148" textLength="0" fill="#000" opacity="0.25"></text>
+    <text x="162" y="138" textLength="0" fill="#fff"></text>
+    <text x="267" y="148" textLength="266" fill="#000" opacity="0.25">Docs</text>
+    <text x="257" y="138" textLength="266" fill="#fff">Docs</text>
+  </g>
+  <image x="40" y="35" width="130" height="130" xlink:href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij48cGF0aCBkPSJNMCAxLjc1QS43NS43NSAwIDAgMSAuNzUgMWg0LjI1M2MxLjIyNyAwIDIuMzE3LjU5IDMgMS41MDFBMy43NDMgMy43NDMgMCAwIDEgMTEuMDA2IDFoNC4yNDVhLjc1Ljc1IDAgMCAxIC43NS43NXYxMC41YS43NS43NSAwIDAgMS0uNzUuNzVoLTQuNTA3YTIuMjUgMi4yNSAwIDAgMC0xLjU5MS42NTlsLS42MjIuNjIxYS43NS43NSAwIDAgMS0xLjA2IDBsLS42MjItLjYyMUEyLjI1IDIuMjUgMCAwIDAgNS4yNTggMTNILjc1YS43NS43NSAwIDAgMS0uNzUtLjc1Wm03LjI1MSAxMC4zMjQuMDA0LTUuMDczLS4wMDItMi4yNTNBMi4yNSAyLjI1IDAgMCAwIDUuMDAzIDIuNUgxLjV2OWgzLjc1N2EzLjc1IDMuNzUgMCAwIDEgMS45OTQuNTc0Wk04Ljc1NSA0Ljc1bC0uMDA0IDcuMzIyYTMuNzUyIDMuNzUyIDAgMCAxIDEuOTkyLS41NzJIMTQuNXYtOWgtMy40OTVhMi4yNSAyLjI1IDAgMCAwLTIuMjUgMi4yNVoiLz48L3N2Zz4="/>
+</svg>

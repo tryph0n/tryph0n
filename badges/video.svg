@@ -1,0 +1,20 @@
+<svg width="61.9" height="20" viewBox="0 0 619 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Video">
+  <title>Video</title>
+  <linearGradient id="XXdpT" x2="0" y2="100%">
+    <stop offset="0" stop-opacity=".1" stop-color="#EEE"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <mask id="FbUcW"><rect width="619" height="200" rx="30" fill="#FFF"/></mask>
+  <g mask="url(#FbUcW)">
+    <rect width="212" height="200" fill="#bf3989"/>
+    <rect width="407" height="200" fill="#bf3989" x="212"/>
+    <rect width="619" height="200" fill="url(#XXdpT)"/>
+  </g>
+  <g aria-hidden="true" text-anchor="start" font-family="Verdana,DejaVu Sans,sans-serif" font-size="110">
+    <text x="172" y="148" textLength="0" fill="#000" opacity="0.25"></text>
+    <text x="162" y="138" textLength="0" fill="#fff"></text>
+    <text x="267" y="148" textLength="307" fill="#000" opacity="0.25">Video</text>
+    <text x="257" y="138" textLength="307" fill="#fff">Video</text>
+  </g>
+  <image x="40" y="35" width="130" height="130" xlink:href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij48cGF0aCBkPSJNMCAzLjc1QzAgMi43ODQuNzg0IDIgMS43NSAyaDEyLjVjLjk2NiAwIDEuNzUuNzg0IDEuNzUgMS43NXY4LjVBMS43NSAxLjc1IDAgMCAxIDE0LjI1IDE0SDEuNzVBMS43NSAxLjc1IDAgMCAxIDAgMTIuMjVabTEuNzUtLjI1YS4yNS4yNSAwIDAgMC0uMjUuMjV2OC41YzAgLjEzOC4xMTIuMjUuMjUuMjVoMTIuNWEuMjUuMjUgMCAwIDAgLjI1LS4yNXYtOC41YS4yNS4yNSAwIDAgMC0uMjUtLjI1WiIvPjxwYXRoIGQ9Ik02IDEwLjU1OVY1LjQ0MmEuMjUuMjUgMCAwIDEgLjM3OS0uMjE1bDQuMjY0IDIuNTU5YS4yNS4yNSAwIDAgMSAwIC40MjhsLTQuMjY0IDIuNTU5QS4yNS4yNSAwIDAgMSA2IDEwLjU1OVoiLz48L3N2Zz4="/>
+</svg>
