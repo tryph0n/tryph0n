@@ -1,0 +1,20 @@
+<svg width="71.1" height="20" viewBox="0 0 711 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Results">
+  <title>Results</title>
+  <linearGradient id="LEGds" x2="0" y2="100%">
+    <stop offset="0" stop-opacity=".1" stop-color="#EEE"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <mask id="EJMKv"><rect width="711" height="200" rx="30" fill="#FFF"/></mask>
+  <g mask="url(#EJMKv)">
+    <rect width="212" height="200" fill="#1b7c83"/>
+    <rect width="499" height="200" fill="#1b7c83" x="212"/>
+    <rect width="711" height="200" fill="url(#LEGds)"/>
+  </g>
+  <g aria-hidden="true" text-anchor="start" font-family="Verdana,DejaVu Sans,sans-serif" font-size="110">
+    <text x="172" y="148" textLength="0" fill="#000" opacity="0.25"></text>
+    <text x="162" y="138" textLength="0" fill="#fff"></text>
+    <text x="267" y="148" textLength="399" fill="#000" opacity="0.25">Results</text>
+    <text x="257" y="138" textLength="399" fill="#fff">Results</text>
+  </g>
+  <image x="40" y="35" width="130" height="130" xlink:href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij48cGF0aCBkPSJNMS41IDEuNzVWMTMuNWgxMy43NWEuNzUuNzUgMCAwIDEgMCAxLjVILjc1YS43NS43NSAwIDAgMS0uNzUtLjc1VjEuNzVhLjc1Ljc1IDAgMCAxIDEuNSAwWm0xNC4yOCAyLjUzLTUuMjUgNS4yNWEuNzUuNzUgMCAwIDEtMS4wNiAwTDcgNy4wNiA0LjI4IDkuNzhhLjc1MS43NTEgMCAwIDEtMS4wNDItLjAxOC43NTEuNzUxIDAgMCAxLS4wMTgtMS4wNDJsMy4yNS0zLjI1YS43NS43NSAwIDAgMSAxLjA2IDBMMTAgNy45NGw0LjcyLTQuNzJhLjc1MS43NTEgMCAwIDEgMS4wNDIuMDE4Ljc1MS43NTEgMCAwIDEgLjAxOCAxLjA0MloiLz48L3N2Zz4="/>
+</svg>

@@ -1,20 +1,20 @@
-<svg width="118.3" height="20" viewBox="0 0 1183 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Data: Etalab 2.0">
-  <title>Data: Etalab 2.0</title>
-  <linearGradient id="JQnMA" x2="0" y2="100%">
+<svg width="117.5" height="20" viewBox="0 0 1175 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Data: CC BY 4.0">
+  <title>Data: CC BY 4.0</title>
+  <linearGradient id="SDwJv" x2="0" y2="100%">
     <stop offset="0" stop-opacity=".1" stop-color="#EEE"/>
     <stop offset="1" stop-opacity=".1"/>
   </linearGradient>
-  <mask id="geoWR"><rect width="1183" height="200" rx="30" fill="#FFF"/></mask>
-  <g mask="url(#geoWR)">
+  <mask id="lZKHD"><rect width="1175" height="200" rx="30" fill="#FFF"/></mask>
+  <g mask="url(#lZKHD)">
     <rect width="520" height="200" fill="#9a6700"/>
-    <rect width="663" height="200" fill="#6b4600" x="520"/>
-    <rect width="1183" height="200" fill="url(#JQnMA)"/>
+    <rect width="655" height="200" fill="#6b4600" x="520"/>
+    <rect width="1175" height="200" fill="url(#SDwJv)"/>
   </g>
   <g aria-hidden="true" text-anchor="start" font-family="Verdana,DejaVu Sans,sans-serif" font-size="110">
     <text x="220" y="148" textLength="260" fill="#000" opacity="0.25">Data</text>
     <text x="210" y="138" textLength="260" fill="#fff">Data</text>
-    <text x="575" y="148" textLength="563" fill="#000" opacity="0.25">Etalab 2.0</text>
-    <text x="565" y="138" textLength="563" fill="#fff">Etalab 2.0</text>
+    <text x="575" y="148" textLength="555" fill="#000" opacity="0.25">CC BY 4.0</text>
+    <text x="565" y="138" textLength="555" fill="#fff">CC BY 4.0</text>
   </g>
   <image x="40" y="35" width="130" height="130" xlink:href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij48cGF0aCBkPSJNMSAzLjVjMC0uNjI2LjI5Mi0xLjE2NS43LTEuNTkuNDA2LS40MjIuOTU2LS43NjcgMS41NzktMS4wNDFDNC41MjUuMzIgNi4xOTUgMCA4IDBjMS44MDUgMCAzLjQ3NS4zMiA0LjcyMi44NjkuNjIyLjI3NCAxLjE3Mi42MiAxLjU3OCAxLjA0LjQwOC40MjYuNy45NjUuNyAxLjU5MXY5YzAgLjYyNi0uMjkyIDEuMTY1LS43IDEuNTktLjQwNi40MjItLjk1Ni43NjctMS41NzkgMS4wNDFDMTEuNDc2IDE1LjY4IDkuODA2IDE2IDggMTZjLTEuODA1IDAtMy40NzUtLjMyLTQuNzIxLS44NjktLjYyMy0uMjc0LTEuMTczLS42Mi0xLjU3OS0xLjA0LS40MDgtLjQyNi0uNy0uOTY1LS43LTEuNTkxWm0xLjUgMGMwIC4xMzMuMDU4LjMxOC4yODIuNTUxLjIyNy4yMzcuNTkxLjQ4MyAxLjEwMS43MDdDNC44OTggNS4yMDUgNi4zNTMgNS41IDggNS41YzEuNjQ2IDAgMy4xMDEtLjI5NSA0LjExOC0uNzQyLjUwOC0uMjI0Ljg3My0uNDcxIDEuMS0uNzA4LjIyNC0uMjMyLjI4Mi0uNDE3LjI4Mi0uNTUgMC0uMTMzLS4wNTgtLjMxOC0uMjgyLS41NTEtLjIyNy0uMjM3LS41OTEtLjQ4My0xLjEwMS0uNzA3QzExLjEwMiAxLjc5NSA5LjY0NyAxLjUgOCAxLjVjLTEuNjQ2IDAtMy4xMDEuMjk1LTQuMTE4Ljc0Mi0uNTA4LjIyNC0uODczLjQ3MS0xLjEuNzA4LS4yMjQuMjMyLS4yODIuNDE3LS4yODIuNTVabTAgNC41YzAgLjEzMy4wNTguMzE4LjI4Mi41NTEuMjI3LjIzNy41OTEuNDgzIDEuMTAxLjcwN0M0Ljg5OCA5LjcwNSA2LjM1MyAxMCA4IDEwYzEuNjQ2IDAgMy4xMDEtLjI5NSA0LjExOC0uNzQyLjUwOC0uMjI0Ljg3My0uNDcxIDEuMS0uNzA4LjIyNC0uMjMyLjI4Mi0uNDE3LjI4Mi0uNTVWNS43MjRjLS4yNDEuMTUtLjUwMy4yODYtLjc3OC40MDdDMTEuNDc1IDYuNjggOS44MDUgNyA4IDdjLTEuODA1IDAtMy40NzUtLjMyLTQuNzIxLS44NjlhNi4xNSA2LjE1IDAgMCAxLS43NzktLjQwN1ptMCAyLjIyNVYxMi41YzAgLjEzMy4wNTguMzE4LjI4Mi41NS4yMjcuMjM3LjU5Mi40ODQgMS4xLjcwOCAxLjAxNi40NDcgMi40NzEuNzQyIDQuMTE4Ljc0MiAxLjY0NyAwIDMuMTAyLS4yOTUgNC4xMTctLjc0Mi41MS0uMjI0Ljg3NC0uNDcgMS4xMDEtLjcwNy4yMjQtLjIzMy4yODItLjQxOC4yODItLjU1MXYtMi4yNzVjLS4yNDEuMTUtLjUwMy4yODUtLjc3OC40MDYtMS4yNDcuNTQ5LTIuOTE3Ljg2OS00LjcyMi44NjktMS44MDUgMC0zLjQ3NS0uMzItNC43MjEtLjg2OWE2LjMyNyA2LjMyNyAwIDAgMS0uNzc5LS40MDZaIi8+PC9zdmc+"/>
 </svg>
