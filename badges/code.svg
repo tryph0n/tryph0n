@@ -1,0 +1,20 @@
+<svg width="59.1" height="20" viewBox="0 0 591 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Code">
+  <title>Code</title>
+  <linearGradient id="yzorD" x2="0" y2="100%">
+    <stop offset="0" stop-opacity=".1" stop-color="#EEE"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <mask id="gAjdw"><rect width="591" height="200" rx="30" fill="#FFF"/></mask>
+  <g mask="url(#gAjdw)">
+    <rect width="212" height="200" fill="#57606a"/>
+    <rect width="379" height="200" fill="#57606a" x="212"/>
+    <rect width="591" height="200" fill="url(#yzorD)"/>
+  </g>
+  <g aria-hidden="true" text-anchor="start" font-family="Verdana,DejaVu Sans,sans-serif" font-size="110">
+    <text x="172" y="148" textLength="0" fill="#000" opacity="0.25"></text>
+    <text x="162" y="138" textLength="0" fill="#fff"></text>
+    <text x="267" y="148" textLength="279" fill="#000" opacity="0.25">Code</text>
+    <text x="257" y="138" textLength="279" fill="#fff">Code</text>
+  </g>
+  <image x="40" y="35" width="130" height="130" xlink:href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij48cGF0aCBkPSJtMTEuMjggMy4yMiA0LjI1IDQuMjVhLjc1Ljc1IDAgMCAxIDAgMS4wNmwtNC4yNSA0LjI1YS43NDkuNzQ5IDAgMCAxLTEuMjc1LS4zMjYuNzQ5Ljc0OSAwIDAgMSAuMjE1LS43MzRMMTMuOTQgOGwtMy43Mi0zLjcyYS43NDkuNzQ5IDAgMCAxIC4zMjYtMS4yNzUuNzQ5Ljc0OSAwIDAgMSAuNzM0LjIxNVptLTYuNTYgMGEuNzUxLjc1MSAwIDAgMSAxLjA0Mi4wMTguNzUxLjc1MSAwIDAgMSAuMDE4IDEuMDQyTDIuMDYgOGwzLjcyIDMuNzJhLjc0OS43NDkgMCAwIDEtLjMyNiAxLjI3NS43NDkuNzQ5IDAgMCAxLS43MzQtLjIxNUwuNDcgOC41M2EuNzUuNzUgMCAwIDEgMC0xLjA2WiIvPjwvc3ZnPg=="/>
+</svg>

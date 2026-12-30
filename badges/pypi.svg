@@ -1,0 +1,20 @@
+<svg width="55.5" height="20" viewBox="0 0 555 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="PyPI">
+  <title>PyPI</title>
+  <linearGradient id="qVeWL" x2="0" y2="100%">
+    <stop offset="0" stop-opacity=".1" stop-color="#EEE"/>
+    <stop offset="1" stop-opacity=".1"/>
+  </linearGradient>
+  <mask id="bwXQe"><rect width="555" height="200" rx="30" fill="#FFF"/></mask>
+  <g mask="url(#bwXQe)">
+    <rect width="212" height="200" fill="#8250df"/>
+    <rect width="343" height="200" fill="#8250df" x="212"/>
+    <rect width="555" height="200" fill="url(#qVeWL)"/>
+  </g>
+  <g aria-hidden="true" text-anchor="start" font-family="Verdana,DejaVu Sans,sans-serif" font-size="110">
+    <text x="172" y="148" textLength="0" fill="#000" opacity="0.25"></text>
+    <text x="162" y="138" textLength="0" fill="#fff"></text>
+    <text x="267" y="148" textLength="243" fill="#000" opacity="0.25">PyPI</text>
+    <text x="257" y="138" textLength="243" fill="#fff">PyPI</text>
+  </g>
+  <image x="40" y="35" width="130" height="130" xlink:href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij48cGF0aCBkPSJtOC44NzguMzkyIDUuMjUgMy4wNDVjLjU0LjMxNC44NzIuODkuODcyIDEuNTE0djYuMDk4YTEuNzUgMS43NSAwIDAgMS0uODcyIDEuNTE0bC01LjI1IDMuMDQ1YTEuNzUgMS43NSAwIDAgMS0xLjc1NiAwbC01LjI1LTMuMDQ1QTEuNzUgMS43NSAwIDAgMSAxIDExLjA0OVY0Ljk1MWMwLS42MjQuMzMyLTEuMjAxLjg3Mi0xLjUxNEw3LjEyMi4zOTJhMS43NSAxLjc1IDAgMCAxIDEuNzU2IDBaTTcuODc1IDEuNjlsLTQuNjMgMi42ODVMOCA3LjEzM2w0Ljc1NS0yLjc1OC00LjYzLTIuNjg1YS4yNDguMjQ4IDAgMCAwLS4yNSAwWk0yLjUgNS42Nzd2NS4zNzJjMCAuMDkuMDQ3LjE3MS4xMjUuMjE2bDQuNjI1IDIuNjgzVjguNDMyWm02LjI1IDguMjcxIDQuNjI1LTIuNjgzYS4yNS4yNSAwIDAgMCAuMTI1LS4yMTZWNS42NzdMOC43NSA4LjQzMloiLz48L3N2Zz4="/>
+</svg>
