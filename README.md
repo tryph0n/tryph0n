@@ -6,10 +6,10 @@ I also worked on a platform where materials scientists run their calculations on
 
 These days I build my own projects. You can look at each of them in the browser:
 
-| [![django-reststroke](https://django-reststroke.readthedocs.io/en/latest/_static/preview.png)](https://django-reststroke.readthedocs.io/en/latest/#clip) | [![saysold](https://tryph0n.github.io/saysold/preview.png)](https://tryph0n.github.io/saysold/) |
+| [![django-reststroke](https://repository-images.githubusercontent.com/1454096783/e2561e72-7bd3-45ef-a63b-e29c67baf589)](https://django-reststroke.readthedocs.io/en/latest/#clip) | [![saysold](https://repository-images.githubusercontent.com/1513616702/699b9c4c-0316-4c64-a5a4-bb0aec2ec657)](https://tryph0n.github.io/saysold/) |
 | --- | --- |
-| [![priceblind](https://tryph0n.github.io/priceblind/img/partage.png)](https://tryph0n.github.io/priceblind/) | [![hybrid-tracker](https://tryph0n.github.io/hybrid-tracker/preview.png)](https://tryph0n.github.io/hybrid-tracker/en/) |
-| [![public-money-fr](https://tryph0n.github.io/public-money-fr/preview.png)](https://tryph0n.github.io/public-money-fr/depenses.html) | |
+| [![priceblind](https://tryph0n.github.io/priceblind/img/partage.png)](https://tryph0n.github.io/priceblind/) | [![hybrid-tracker](https://repository-images.githubusercontent.com/1468458442/9a08da3f-a1ac-420c-80ef-5f0d519db9d6)](https://tryph0n.github.io/hybrid-tracker/en/) |
+| [![public-money-fr](https://repository-images.githubusercontent.com/1472364553/831ebaca-dd57-4755-94e3-72a93012e8ec)](https://tryph0n.github.io/public-money-fr/depenses.html) | |
 
 ### django-reststroke
 
