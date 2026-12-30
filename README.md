@@ -23,7 +23,7 @@ Tells a clothing wholesaler which customers owe him money, and since when. A sal
 
 ### priceblind
 
-[![Site](badges/site.svg)](https://tryph0n.github.io/priceblind/) [![Docs](badges/docs.svg)](https://github.com/tryph0n/priceblind/tree/main/docs) [![Results](badges/results.svg)](https://huggingface.co/spaces/sam-bot/priceblind-tests) [![Data, test runs](badges/data-runs.svg)](https://huggingface.co/datasets/sam-bot/priceblind-runs) [![Code](badges/code.svg)](https://github.com/tryph0n/priceblind)<br>
+[![Site](badges/site.svg)](https://tryph0n.github.io/priceblind/) [![Docs](badges/docs.svg)](https://github.com/tryph0n/priceblind/tree/main/docs) [![Results](badges/results.svg)](https://sam-bot-priceblind-tests.static.hf.space/) [![Data, test runs](badges/data-runs.svg)](https://huggingface.co/datasets/sam-bot/priceblind-runs) [![Code](badges/code.svg)](https://github.com/tryph0n/priceblind)<br>
 Advises the customers of an online shop, with prices that come from the catalogue. Plain code reads each sentence of the AI and removes the prices and promises it recognises. A [test bench](https://github.com/tryph0n/priceblind/tree/main/benchmarks) asks different models the same questions and [counts their mistakes](https://github.com/tryph0n/priceblind/blob/main/docs/measurements.md). Not open to real customers yet. Page in French.
 
 ### hybrid-tracker
